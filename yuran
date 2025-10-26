@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cek Yuran</title>
+</head>
+<body>
+    <h1>Cek Yuran</h1>
+    <p>Yuran sebanyak RM3 belum dibayar oleh semua orang.</p>
+    <ul>
+        <li>Adam: Belum Bayar (RM3)</li>
+        <li>Faris: Belum Bayar (RM3)</li>
+        <li>Khairul: Belum Bayar (RM3)</li>
+    </ul>
+</body>
+</html> 
